@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Janki ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;min-height:100vh;
+ display:flex;align-items:center;justify-content:center;
+ background:linear-gradient(135deg,#ff758c,#ff7eb3,#ffc3a0);
+ font-family:Arial,sans-serif;text-align:center;
+ overflow:hidden;
+}
+.card{
+ background:white;padding:35px 22px;
+ border-radius:25px;width:90%;max-width:400px;
+ box-shadow:0 10px 35px #9d315b55;
+ position:relative;z-index:2;
+}
+.heart{font-size:65px;animation:beat 1s infinite}
+@keyframes beat{50%{transform:scale(1.2)}}
+h1{color:#ff3675}
+p{color:#555;font-size:18px;line-height:1.6}
+button{
+ border:0;border-radius:30px;padding:14px 28px;
+ font-size:17px;margin:8px;cursor:pointer;
+}
+#yes{background:#ff3675;color:white}
+#no{background:#eee;color:#444}
+#message{color:#ff3675;font-weight:bold}
+.heartfall{
+ position:absolute;top:-30px;
+ animation:fall 5s linear infinite;
+}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+</style>
+</head>
+<body>
+<div class="card">
+ <div class="heart">❤️</div>
+ <h1>Dear Janki ❤️</h1>
+ <p>
+  From Dhrumil 💕<br>
+  You are the most special person in my life.
+  Your smile makes my day beautiful.
+  I want to make every moment special with you.
+ </p>
+ <h2>Will You Be Mine Forever? 💍</h2>
+ <button id="yes" onclick="yesClick()">YES ❤️</button>
+ <button id="no" onclick="noClick()">NO 🙈</button>
+ <p id="message"></p>
+</div>
+<script>
+function yesClick(){
+ document.getElementById("message").innerHTML=
+ "I LOVE YOU JANKI! ❤️🥰<br>Forever Yours, Dhrumil 💍";
+ for(let i=0;i<35;i++){
+  let h=document.createElement("div");
+  h.innerHTML="❤️";
+  h.className="heartfall";
+  h.style.left=Math.random()*100+"vw";
+  h.style.animationDelay=Math.random()*3+"s";
+  document.body.appendChild(h);
+ }
+}
+function noClick(){
+ document.getElementById("message").innerHTML=
+ "Please think once again Janki 🥺❤️";
+}
+</script>
+</body>
+</html>
